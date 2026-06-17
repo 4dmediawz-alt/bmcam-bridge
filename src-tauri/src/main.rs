@@ -27,7 +27,7 @@ fn main() {
 
             // 注册全局状态
             app.manage(AppState {
-                receiver: std::sync::Mutex::new(receiver_manager),
+                receiver: tokio::sync::Mutex::new(receiver_manager),
                 obs: obs_controller,
             });
 
