@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+src-tauri/target/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / Secrets
+.env
+.env.local
+*.env
+
+# Local build artifacts (C/Rust)
+*.exe
+*.obj
+*.pdb
+*.dll
+*.lib
+*.def
+build_log.txt
+rustc_wrapper.bat
+
+# Tauri bundle output (optional - keep if you want to ship them)
+# src-tauri/binaries/
